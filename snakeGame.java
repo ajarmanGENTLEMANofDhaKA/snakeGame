@@ -3,6 +3,7 @@ import  javax.swing.*;
 
 public class snakeGame extends JFrame {
     snakeGame() {
+        super("snake game");
         setSize(300 , 300);
         setLocationRelativeTo(null);
         setVisible(true);
